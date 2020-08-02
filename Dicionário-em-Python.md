@@ -32,7 +32,7 @@ print(len(dico))
 **Adicionando elementos em um dicionário**
 Para inserir novos elementos em um dicionário, existem duas formas. A primeira é passar o valor ao índice de um dicionário e a segunda é utilizando o método update(), passando como parâmetro a chave e o elemento a ser adicionado:
 
-meu_dicionario = {1 : 'Fabio', 2 : 'Maria', 3 : 'João', 4 : 'José'}
+dico = {1 : 'Fabio', 2 : 'Maria', 3 : 'João', 4 : 'José'}
 
 dico[5] = 'Joaquina'
 print(dico)
@@ -43,7 +43,7 @@ print(dico)
 **Removendo elementos de um dicionário**
 Para remover elementos de um dicionário utilizamos o método pop() seguido do índice do elemento que deve ser removido. Isso fará com que o elemento seja removido, como podemos ver no código abaixo:
 
-meu_dicionario = {1 : 'Fabio', 2 : 'Maria', 3 : 'João', 4 : 'José'}
+dico = {1 : 'Fabio', 2 : 'Maria', 3 : 'João', 4 : 'José'}
 
 #pop()
 dico.pop(2)
