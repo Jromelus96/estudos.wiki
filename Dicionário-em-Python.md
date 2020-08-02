@@ -4,9 +4,18 @@
 - Um { Dicionário } consiste em uma chave e depois emum valor associado.
   esse valor pode ser quase qualquer tipo objeto em Python
 
- Ex : meu_dicionario = {1 : 'Fabio', 2 : 'Maria', 3 : 'João', 4 : 'José'}
-      print(type(meu_dicionario))
+ Ex : dico = {1 : 'Fabio', 2 : 'Maria', 3 : 'João', 4 : 'José'}
+      print(type(dico))
 
-      meu_dicionario_2 = dict({1 : 'Fabio', 2 : 'Maria', 3 : 'João', 4 : 'José'})
-      print(type(meu_dicionario_2))
+      dico2 = dict({1 : 'Fabio', 2 : 'Maria', 3 : 'João', 4 : 'José'})
+      print(type(dico2))
 
+
+**Retornando elementos pelo índice**
+Para retornar um elemento pelo seu índice de um dicionário, há duas formas. A primeira é passando, entre colchetes ([]) o índice do elemento desejado. Já a segunda é utilizando o método get() com a posição do elemento como parâmetro:
+
+meu_dicionario = {1 : 'Fabio', 2 : 'Maria', 3 : 'João', 4 : 'José'}
+
+#get()
+print(meu_dicionario[2])
+print(meu_dicionario.get(4))
